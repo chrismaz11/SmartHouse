@@ -19,7 +19,7 @@
   "author": "Your Name",
   "license": "MIT",
   "devDependencies": {
-    "electron": "^39.2.7",
+    "electron": "^39.8.5",
     "electron-builder": "^24.0.0"
   },
   "dependencies": {
